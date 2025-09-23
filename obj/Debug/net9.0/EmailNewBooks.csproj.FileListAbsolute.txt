@@ -1,0 +1,14 @@
+C:\Users\jgage1\Documents\VSCODE\EmailNewBooks\bin\Debug\net9.0\EmailNewBooks.exe
+C:\Users\jgage1\Documents\VSCODE\EmailNewBooks\bin\Debug\net9.0\EmailNewBooks.deps.json
+C:\Users\jgage1\Documents\VSCODE\EmailNewBooks\bin\Debug\net9.0\EmailNewBooks.runtimeconfig.json
+C:\Users\jgage1\Documents\VSCODE\EmailNewBooks\bin\Debug\net9.0\EmailNewBooks.dll
+C:\Users\jgage1\Documents\VSCODE\EmailNewBooks\bin\Debug\net9.0\EmailNewBooks.pdb
+C:\Users\jgage1\Documents\VSCODE\EmailNewBooks\obj\Debug\net9.0\EmailNewBooks.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jgage1\Documents\VSCODE\EmailNewBooks\obj\Debug\net9.0\EmailNewBooks.AssemblyInfoInputs.cache
+C:\Users\jgage1\Documents\VSCODE\EmailNewBooks\obj\Debug\net9.0\EmailNewBooks.AssemblyInfo.cs
+C:\Users\jgage1\Documents\VSCODE\EmailNewBooks\obj\Debug\net9.0\EmailNewBooks.csproj.CoreCompileInputs.cache
+C:\Users\jgage1\Documents\VSCODE\EmailNewBooks\obj\Debug\net9.0\EmailNewBooks.dll
+C:\Users\jgage1\Documents\VSCODE\EmailNewBooks\obj\Debug\net9.0\refint\EmailNewBooks.dll
+C:\Users\jgage1\Documents\VSCODE\EmailNewBooks\obj\Debug\net9.0\EmailNewBooks.pdb
+C:\Users\jgage1\Documents\VSCODE\EmailNewBooks\obj\Debug\net9.0\EmailNewBooks.genruntimeconfig.cache
+C:\Users\jgage1\Documents\VSCODE\EmailNewBooks\obj\Debug\net9.0\ref\EmailNewBooks.dll
